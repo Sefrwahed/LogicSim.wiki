@@ -2,7 +2,7 @@
 
 ## Contribution
 
-Our goal is to keep the master branch clean, So before you work on some issue create a new branch using this convention `#<number of the issue>-<issue title>`,
+Our goal is to keep the master branch clean, So before you work on some issue create a new branch using this convention `#<number of the issue>-<Short description>`,
 
 For example, if the issue title was "Setting up UI" and its number is 1, then, you branch name will be `#1 - Setting up UI`
 
