@@ -48,3 +48,19 @@ Node::Node()
 {
 }
 ```
+
+**Note** don't use the opaque pointer pattern with small data-structure classes, but If you find yourself dealing with a big amount of data and you have to declare a lot of methods, then you should follow the opaque pointer pattern
+
+See those examples:
+
+**classes in the following link don't implement opaque pointer:**
+
+https://projects.kde.org/projects/extragear/graphics/digikam/repository/revisions/master/entry/libs/database/dbjobs/dbjobinfo.h
+
+**the following class implementation uses opaque pointer:**
+
+`header file:`
+https://projects.kde.org/projects/extragear/graphics/digikam/repository/revisions/master/entry/libs/dtrash/dtrashitemmodel.h
+
+`source file:`
+https://projects.kde.org/projects/extragear/graphics/digikam/repository/revisions/master/entry/libs/dtrash/dtrashitemmodel.cpp
