@@ -4,7 +4,7 @@
 
 Our goal is to keep the master branch clean, So before you work on some issue create a new branch using this convention `#<number of the issue>-<Short description>`,
 
-For example, if the issue title was "Setting up UI" and its number is 1, then, you branch name will be `#1 - Setting up UI`
+For example, if the issue title was "Setting up UI" and its number is 1, then, you branch name will be `#1-Setting-up-UI`
 
 Checkout to your new branch, start working and keep you commit atomic, also make sure that you are using the commit message convention, which is `#<number of the issue> - <commit message>`
 
