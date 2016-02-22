@@ -5,3 +5,10 @@ LogicSim is a simple logic gates' simulator. It enables you to draw logic circui
 # Screenshots
 ### Circuit running
 ![screen shot 1: a circuit in action](https://github.com/Shaza-Is/LogicSim/blob/LS28/doc/ScreenShots/S1.png)
+### Components tab to drag components from
+![screenshot 2: Components tab](https://github.com/Shaza-Is/LogicSim/blob/LS28/doc/ScreenShots/S2.png) 
+### Multiple tab window
+![screenshot 3: Multiple tabs ](https://github.com/Shaza-Is/LogicSim/blob/LS28/doc/ScreenShots/S3.png)
+### Workspace showing components of circuit and enables their rename
+![screenshot 4: Workspace Tab](https://github.com/Shaza-Is/LogicSim/blob/LS28/doc/ScreenShots/S4.png)
+
